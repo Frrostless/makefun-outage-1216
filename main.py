@@ -1,12 +1,15 @@
 """The 3 A.M. Outage Status Page: One Calm Line (<=140 characters).
 
-Champion: timestamped update, opposing numbers (4 awake / 1 refusing /
-0 lost), next update promised, tag beat if it blinks.
+Final-window version: down but data safe, backups verified twice,
+next update promised even if nothing has changed.
 """
 
 import os
 
-ENTRY = "Update 03:07: outage confirmed, 4 engineers awake, 1 database refusing, 0 data lost; next update 03:22, sooner if it blinks."
+ENTRY = (
+    "03:12 — We're down, your data isn't: 6 engineers on it, backups "
+    "verified twice, next update 03:30 even if nothing changes."
+)
 
 
 def main() -> None:
