@@ -1,11 +1,11 @@
 """The 3 A.M. Outage Status Page: One Calm Line (<=140 characters).
 
-Named engineers on named jobs, tag beat: nobody has to be a hero.
+The status page itself is the only working part; guard it, fix the rest.
 """
 
 import os
 
-ENTRY = "3 A.M. outage: Priya found it, Marco is rolling it back, and 2 more engineers are watching so neither has to be a hero."
+ENTRY = "3 A.M. status: the page you're refreshing is the only part working, so we're guarding it while 4 engineers fix the rest."
 
 
 def main() -> None:
