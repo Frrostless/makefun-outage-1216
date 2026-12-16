@@ -1,11 +1,11 @@
 """The 3 A.M. Outage Status Page: One Calm Line (<=140 characters).
 
-The status page itself is the only working part; guard it, fix the rest.
+Second-person reassurance: staffed, sorry, enough witnesses already.
 """
 
 import os
 
-ENTRY = "3 A.M. status: the page you're refreshing is the only part working, so we're guarding it while 4 engineers fix the rest."
+ENTRY = "If you're reading this at 3 A.M., we're sorry and we're staffed: go back to sleep, the outage has enough witnesses."
 
 
 def main() -> None:
