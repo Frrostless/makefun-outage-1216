@@ -1,11 +1,11 @@
 """The 3 A.M. Outage Status Page: One Calm Line (<=140 characters).
 
-Second-person reassurance: staffed, sorry, enough witnesses already.
+Scale mismatch: one expired certificate outvotes forty thousand users.
 """
 
 import os
 
-ENTRY = "If you're reading this at 3 A.M., we're sorry and we're staffed: go back to sleep, the outage has enough witnesses."
+ENTRY = "3 A.M. outage: 1 expired certificate outvoted 40,000 users; 4 engineers are restoring democracy and the login page."
 
 
 def main() -> None:
