@@ -1,11 +1,12 @@
 """The 3 A.M. Outage Status Page: One Calm Line (<=140 characters).
 
-Scale mismatch: one expired certificate outvotes forty thousand users.
+Champion: timestamped update, opposing numbers (4 awake / 1 refusing /
+0 lost), next update promised, tag beat if it blinks.
 """
 
 import os
 
-ENTRY = "3 A.M. outage: 1 expired certificate outvoted 40,000 users; 4 engineers are restoring democracy and the login page."
+ENTRY = "Update 03:07: outage confirmed, 4 engineers awake, 1 database refusing, 0 data lost; next update 03:22, sooner if it blinks."
 
 
 def main() -> None:
